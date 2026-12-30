@@ -23,7 +23,7 @@
 		"repository": "coworkinc/plugin-email-unified-inbox"
 	},
 	"dependencies": {
-		"@mailflare/plugin-sdk": "*"
+		"@genius/workspace-plugin-sdk": "*"
 	},
 	"peerDependencies": {
 		"next": "*",

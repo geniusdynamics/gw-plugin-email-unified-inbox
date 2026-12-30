@@ -1,4 +1,4 @@
-import type { PluginRoute } from "@mailflare/plugin-sdk";
+import type { PluginRoute } from "@genius/workspace-plugin-sdk";
 import { readChoice, saveChoice, type Choice } from "./choice";
 
 const MAX_ITEMS = 500;

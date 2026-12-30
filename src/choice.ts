@@ -1,4 +1,4 @@
-import type { PluginContext } from "@mailflare/plugin-sdk";
+import type { PluginContext } from "@genius/workspace-plugin-sdk";
 
 const COLLECTION = "inboxes";
 

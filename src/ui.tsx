@@ -1,6 +1,6 @@
 "use client";
 
-import { definePluginUi } from "@mailflare/plugin-sdk/ui";
+import { definePluginUi } from "@genius/workspace-plugin-sdk/ui";
 import { UnifiedNav } from "./components/unified-nav";
 import { UnifiedSettings } from "./components/unified-settings";
 

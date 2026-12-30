@@ -1,9 +1,9 @@
 "use client";
 
 import { useState, type ReactNode } from "react";
-import { Button, cn, Label, Panel, Switch } from "@mailflare/plugin-sdk/ui";
-import { useLanguage } from "@mailflare/plugin-sdk/host/components/language-provider";
-import { useSelectedMailbox } from "@mailflare/plugin-sdk/host/components/mailbox-provider";
+import { Button, cn, Label, Panel, Switch } from "@genius/workspace-plugin-sdk/ui";
+import { useLanguage } from "@genius/workspace-plugin-sdk/host/components/language-provider";
+import { useSelectedMailbox } from "@genius/workspace-plugin-sdk/host/components/mailbox-provider";
 import { useChoice } from "./use-choice";
 import { VIEWS } from "./views";
 

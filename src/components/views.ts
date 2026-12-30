@@ -10,8 +10,8 @@ import {
 	Star,
 	Tag,
 	Trash2,
-} from "@mailflare/plugin-sdk/host/components/icons";
-import type { TranslationKey } from "@mailflare/plugin-sdk/host/lib/i18n/types";
+} from "@genius/workspace-plugin-sdk/host/components/icons";
+import type { TranslationKey } from "@genius/workspace-plugin-sdk/host/lib/i18n/types";
 
 /** The views over all inboxes, in menu order. */
 export const VIEWS = [

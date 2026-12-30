@@ -3,14 +3,14 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { useLanguage } from "@mailflare/plugin-sdk/host/components/language-provider";
-import { ChevronDown, ChevronRight, Inbox, Tag } from "@mailflare/plugin-sdk/host/components/icons";
-import { useSelectedMailbox } from "@mailflare/plugin-sdk/host/components/mailbox-provider";
-import { useSidebar } from "@mailflare/plugin-sdk/host/components/sidebar-state";
-import { Button } from "@mailflare/plugin-sdk/host/components/ui/button";
-import { useMessageCounts } from "@mailflare/plugin-sdk/host/hooks/use-message-counts";
-import { getMailboxFolders } from "@mailflare/plugin-sdk/host/lib/folders/client";
-import { hasActivePromotions } from "@mailflare/plugin-sdk/host/lib/promotions/ui-utils";
+import { useLanguage } from "@genius/workspace-plugin-sdk/host/components/language-provider";
+import { ChevronDown, ChevronRight, Inbox, Tag } from "@genius/workspace-plugin-sdk/host/components/icons";
+import { useSelectedMailbox } from "@genius/workspace-plugin-sdk/host/components/mailbox-provider";
+import { useSidebar } from "@genius/workspace-plugin-sdk/host/components/sidebar-state";
+import { Button } from "@genius/workspace-plugin-sdk/host/components/ui/button";
+import { useMessageCounts } from "@genius/workspace-plugin-sdk/host/hooks/use-message-counts";
+import { getMailboxFolders } from "@genius/workspace-plugin-sdk/host/lib/folders/client";
+import { hasActivePromotions } from "@genius/workspace-plugin-sdk/host/lib/promotions/ui-utils";
 import { useChoice } from "./use-choice";
 import { VIEWS } from "./views";
 

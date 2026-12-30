@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import { apiFetch } from "@mailflare/plugin-sdk/ui";
+import { apiFetch } from "@genius/workspace-plugin-sdk/ui";
 
 const URL = "/api/plugins/email-unified-inbox/choice";
 const CHANGED = "mailflare:unified-choice-changed";
